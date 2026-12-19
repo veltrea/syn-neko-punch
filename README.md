@@ -3,6 +3,11 @@
 A joke synth for the MPC by veltrea. Two octaves of keys on the screen light up as notes arrive,
 and a cat moves over the key and punches it, left paw and right paw in turn.
 
+![Neko Punch: the cat punches the lit keys and dives to far ones](docs/images/neko-punch.gif)
+
+The animation is put together on a Mac from the plugin's own picture values (`tools/demo/make_demo.sh`).
+On the MPC the four knobs (Volume, Sound, Decay, Tone) are also shown above the cat.
+
 Specification: [SPEC.md](SPEC.md) (Japanese: [SPEC.ja.md](SPEC.ja.md)).
 
 ## Controls

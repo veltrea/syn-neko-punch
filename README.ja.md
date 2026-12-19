@@ -3,6 +3,11 @@
 veltrea による MPC 用の冗談のシンセです。ノートが届くと、画面の 2 オクターブの鍵盤のその鍵が光ります。
 画面の猫がその鍵の上へ移り、左手と右手で交互に猫パンチをします。
 
+![Neko Punch: 猫が光った鍵盤を殴り、遠い鍵盤へは飛び込む](docs/images/neko-punch.gif)
+
+この動画は、プラグイン自身が決めた絵の値をもとに、Mac の上で組み立てたものです（`tools/demo/make_demo.sh`）。
+MPC の画面では、猫の上に 4 つのつまみ（Volume・Sound・Decay・Tone）も表示されます。
+
 仕様書: [SPEC.ja.md](SPEC.ja.md)（英語版: [SPEC.md](SPEC.md)）
 
 ## つまみ
