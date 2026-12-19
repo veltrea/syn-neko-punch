@@ -1,0 +1,17 @@
+{
+  "name": "Neko Punch",
+  "manufacturer": "veltrea",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "VNJ6",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/neko-punch-arm32.so",
+  "file64": "VST/neko-punch-arm64.so",
+  "description": "Neko Punch: a joke synth. Two octaves of keys light up as notes arrive, and a cat jumps to the key and punches it. Sounds: Nya (a meow-like formant voice), Toy Piano, Bleep.",
+  "author": "veltrea",
+  "url": "",
+  "license": "MIT"
+}

@@ -1,0 +1,43 @@
+MIT License
+
+Copyright (c) 2026 veltrea
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Third-party components
+----------------------
+
+The public repository also contains these files from the MPC Plugin SDK,
+MIT License, Copyright (c) 2026 inMusic Brands, Inc.:
+
+  src/mpc_plugin.h, src/mpc_resources.h, src/mpc_vst2_abi.h, src/dsp/*.h
+
+src/mpc_levellog.h and the changes to src/mpc_plugin.h and src/mpc_resources.h
+are by veltrea and are under the MIT License above.
+
+The voice handling and MIDI loop in src/NekoPunch.cpp follow the SimpleSynth
+example of the same SDK (examples/SimpleSynth, MIT License, Copyright (c) 2026
+inMusic Brands, Inc.).
+
+"MPC" and "Akai Professional" are trademarks of inMusic Brands, Inc. "VST" is
+a trademark of Steinberg Media Technologies GmbH. These names are not covered
+by this license.
+
+The cat and all other pictures in assets/ are original drawings made by
+art/make_art.py.

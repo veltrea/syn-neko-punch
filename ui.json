@@ -1,0 +1,345 @@
+{
+  "kit": {
+    "theme": "amber"
+  },
+  "style": {
+    "background": "ff221e2e"
+  },
+  "qlinkGroups": "rows",
+  "pages": [
+    {
+      "name": "NEKO",
+      "layout": "free",
+      "background": "bg.png",
+      "pictures": [
+        {
+          "image": "white_key.png",
+          "param": "Key 01",
+          "x": 70,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 03",
+          "x": 146,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 05",
+          "x": 222,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 06",
+          "x": 298,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 08",
+          "x": 374,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 10",
+          "x": 450,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 12",
+          "x": 526,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 13",
+          "x": 602,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 15",
+          "x": 678,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 17",
+          "x": 754,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 18",
+          "x": 830,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 20",
+          "x": 906,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 22",
+          "x": 982,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 24",
+          "x": 1058,
+          "y": 410
+        },
+        {
+          "image": "white_key.png",
+          "param": "Key 25",
+          "x": 1134,
+          "y": 410
+        },
+        {
+          "image": "black_key.png",
+          "param": "Key 02",
+          "x": 124,
+          "y": 410
+        },
+        {
+          "image": "black_key.png",
+          "param": "Key 04",
+          "x": 200,
+          "y": 410
+        },
+        {
+          "image": "black_key.png",
+          "param": "Key 07",
+          "x": 352,
+          "y": 410
+        },
+        {
+          "image": "black_key.png",
+          "param": "Key 09",
+          "x": 428,
+          "y": 410
+        },
+        {
+          "image": "black_key.png",
+          "param": "Key 11",
+          "x": 504,
+          "y": 410
+        },
+        {
+          "image": "black_key.png",
+          "param": "Key 14",
+          "x": 656,
+          "y": 410
+        },
+        {
+          "image": "black_key.png",
+          "param": "Key 16",
+          "x": 732,
+          "y": 410
+        },
+        {
+          "image": "black_key.png",
+          "param": "Key 19",
+          "x": 884,
+          "y": 410
+        },
+        {
+          "image": "black_key.png",
+          "param": "Key 21",
+          "x": 960,
+          "y": 410
+        },
+        {
+          "image": "black_key.png",
+          "param": "Key 23",
+          "x": 1036,
+          "y": 410
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 01",
+          "x": 0,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 02",
+          "x": 38,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 03",
+          "x": 76,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 04",
+          "x": 114,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 05",
+          "x": 152,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 06",
+          "x": 228,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 07",
+          "x": 266,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 08",
+          "x": 304,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 09",
+          "x": 342,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 10",
+          "x": 380,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 11",
+          "x": 418,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 12",
+          "x": 456,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 13",
+          "x": 532,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 14",
+          "x": 570,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 15",
+          "x": 608,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 16",
+          "x": 646,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 17",
+          "x": 684,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 18",
+          "x": 760,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 19",
+          "x": 798,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 20",
+          "x": 836,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 21",
+          "x": 874,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 22",
+          "x": 912,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 23",
+          "x": 950,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 24",
+          "x": 988,
+          "y": 120
+        },
+        {
+          "image": "cat.png",
+          "param": "Cat 25",
+          "x": 1064,
+          "y": 120
+        }
+      ],
+      "controls": [
+        {
+          "param": "Volume",
+          "widget": "knob",
+          "x": 23,
+          "y": 20
+        },
+        {
+          "param": "Sound",
+          "widget": "knob",
+          "overlay": "menu",
+          "x": 343,
+          "y": 20
+        },
+        {
+          "param": "Decay",
+          "widget": "knob",
+          "x": 663,
+          "y": 20
+        },
+        {
+          "param": "Tone",
+          "widget": "knob",
+          "x": 983,
+          "y": 20
+        }
+      ]
+    }
+  ]
+}
