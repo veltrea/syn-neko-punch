@@ -6,7 +6,7 @@ cd "$(dirname "$0")/../.."
 FPS=25
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-c++ -std=c++17 -O2 -I../sdk/framework -o "$tmp/trace" tools/demo/trace.cpp
+c++ -std=c++17 -O2 -I../sdk/framework -Isrc -o "$tmp/trace" tools/demo/trace.cpp
 "$tmp/trace" build/native/neko-punch.dylib "$FPS" 0 > "$tmp/trace.txt"
 mkdir -p docs/images
 python3 tools/demo/render.py "$tmp/trace.txt" "$FPS" docs/images/neko-punch.gif \
