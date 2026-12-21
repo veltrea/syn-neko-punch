@@ -162,6 +162,17 @@ public:
         volume_.snap(dbToGain(get(kVolume)));
     }
 
+    // A preset or project load sets the parameter values but does not tell the MPC, so the MPC
+    // kept showing the old knob positions until the plugin screen was reopened. Neko Punch keeps
+    // no extra state; it only tells the MPC that every value may have changed.
+    void loadExtraState(const uint8_t* /*data*/, size_t /*size*/) override { notifyAllParams(); }
+    void stateLoadedWithoutExtra() override { notifyAllParams(); }
+
+    void notifyAllParams()
+    {
+        for (int k = 0; k < numParams(); ++k) notifyHostParameterChanged(k);
+    }
+
     void process(mpc::ProcessContext& ctx) override
     {
         sound_ = getInt(kSound);
